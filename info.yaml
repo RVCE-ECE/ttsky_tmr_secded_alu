@@ -1,7 +1,7 @@
 # Tiny Tapeout project information
 project:
   title:        "Fault-Tolerant TMR + SECDED ALU"
-  author:       "M V Amarnath,Manthan S Bhatt,Phani Saran Challa,Prajwal B K,Shylashree N, RV College of Engineering"
+  author:       "M V Amarnath,Manthan S Bhatt,Phani Saran Challa,Prajwal B K, Eleena Mohapatra, RV College of Engineering"
   discord:      ""
   description:  "Fault-Tolerant 8-bit ALU & Register File with Triple Modular Redundancy (TMR) and Hamming (13,8) SECDED"
   language:     "Verilog"
